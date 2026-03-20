@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disney+ UK & Europe | Movies, series and Originals</title>
+    <meta
+      name="description"
+      content="Disney+ showcase page in English built from scratch with HTML, CSS and JavaScript. Explore plans, features and supported devices."
+    />
+    <meta
+      name="keywords"
+      content="Disney+, streaming, movies, series, Disney, Pixar, Marvel, Star Wars, subscription"
+    />
+    <meta property="og:title" content="Disney+ | Premium streaming" />
+    <meta
+      property="og:description"
+      content="A responsive and accessible Disney+ showcase page designed to drive subscriptions."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="alternate" hreflang="fr" href="../index.html" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="./index.html" aria-label="Disney+ English">
+          <img src="../assets/images/logo-disney.svg" alt="" width="96" height="39" />
+        </a>
+
+        <div class="site-header__actions">
+          <a class="button button--ghost" href="../index.html" hreflang="fr" lang="fr">FR</a>
+          <a class="button button--dark" href="#faq">LOG IN</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="hero__background" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <p class="eyebrow" data-reveal>Premium streaming</p>
+          <img
+            class="hero__logo"
+            src="../assets/images/grand-logo-disney-plus.png"
+            alt="Disney+"
+            width="320"
+            height="120"
+            data-reveal
+          />
+          <h1 data-reveal>
+            New Originals, blockbuster movies, iconic series and even more streaming
+          </h1>
+          <p class="hero__lead" data-reveal>
+            Stream Disney, Pixar, Marvel, Star Wars, National Geographic and Star in
+            one polished experience built for every screen in your home.
+          </p>
+
+          <div class="hero__actions" data-reveal>
+            <a class="button button--primary" href="#plans">SUBSCRIBE NOW</a>
+            <a class="button button--outline" href="#only-on-disney">SEE PLANS</a>
+          </div>
+
+          <p class="hero__note" data-reveal>
+            Starting from €5.99/month. Cancel anytime.
+          </p>
+
+          <ul class="hero__chips" aria-label="Available brands" data-reveal>
+            <li>Disney</li>
+            <li>Pixar</li>
+            <li>Marvel</li>
+            <li>Star Wars</li>
+            <li>National Geographic</li>
+            <li>Star</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="only-on-disney" class="section section--feature">
+        <div class="container feature feature--split">
+          <div class="feature__copy" data-reveal>
+            <p class="eyebrow">Only on Disney+</p>
+            <h2>Exclusive releases, iconic franchises and premium storytelling</h2>
+            <p>
+              Discover event series such as <strong>Shōgun</strong>, acclaimed
+              Originals, timeless classics and major releases inside one carefully
+              curated platform.
+            </p>
+            <ul class="bullet-list">
+              <li>Exclusive series and Originals available in one place</li>
+              <li>A premium visual identity aligned with the Disney+ brand</li>
+              <li>Simple discovery paths to the titles people want first</li>
+            </ul>
+          </div>
+
+          <figure class="feature__media feature__media--cover" data-reveal>
+            <img
+              src="../assets/images/original_4.jpeg"
+              alt="Shōgun promotional artwork with a row of featured Disney+ titles"
+              width="1600"
+              height="900"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section id="plans" class="section">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Choose your plan</p>
+            <h2>Three offers built around how you stream</h2>
+            <p>
+              Pick the option that matches your habits. Every plan gives access to the
+              Disney+ world with a consistent experience across mobile, tablet,
+              desktop and connected TV.
+            </p>
+          </div>
+
+          <div class="plan-table-wrapper" data-reveal>
+            <table class="plan-table">
+              <caption class="sr-only">Comparison of Disney+ plans available in Europe</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Features</th>
+                  <th scope="col">
+                    <span class="plan-name">Standard with Ads</span>
+                    <span class="plan-price">€5.99 / month</span>
+                  </th>
+                  <th scope="col">
+                    <span class="plan-name">Standard</span>
+                    <span class="plan-price">€9.99 / month</span>
+                  </th>
+                  <th scope="col">
+                    <span class="plan-name">Premium</span>
+                    <span class="plan-price">€13.99 / month</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Video quality</th>
+                  <td>Full HD 1080p</td>
+                  <td>Full HD 1080p</td>
+                  <td>4K UHD and HDR</td>
+                </tr>
+                <tr>
+                  <th scope="row">Simultaneous streams</th>
+                  <td>2 screens</td>
+                  <td>2 screens</td>
+                  <td>4 screens</td>
+                </tr>
+                <tr>
+                  <th scope="row">Downloads</th>
+                  <td>
+                    <span class="plan-status">
+                      <img src="../assets/images/logo-croix.svg" alt="" width="20" height="20" />
+                      <span class="sr-only">Not included</span>
+                    </span>
+                  </td>
+                  <td>
+                    <span class="plan-status">
+                      <img
+                        src="../assets/images/logo-valide-blanc.svg"
+                        alt=""
+                        width="20"
+                        height="20"
+                      />
+                      <span class="sr-only">Included</span>
+                    </span>
+                  </td>
+                  <td>
+                    <span class="plan-status">
+                      <img
+                        src="../assets/images/logo-valide-blanc.svg"
+                        alt=""
+                        width="20"
+                        height="20"
+                      />
+                      <span class="sr-only">Included</span>
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Ad-free experience</th>
+                  <td>
+                    <span class="plan-status">
+                      <img src="../assets/images/logo-croix.svg" alt="" width="20" height="20" />
+                      <span class="sr-only">Not included</span>
+                    </span>
+                  </td>
+                  <td>
+                    <span class="plan-status">
+                      <img
+                        src="../assets/images/logo-valide-blanc.svg"
+                        alt=""
+                        width="20"
+                        height="20"
+                      />
+                      <span class="sr-only">Included</span>
+                    </span>
+                  </td>
+                  <td>
+                    <span class="plan-status">
+                      <img
+                        src="../assets/images/logo-valide-blanc.svg"
+                        alt=""
+                        width="20"
+                        height="20"
+                      />
+                      <span class="sr-only">Included</span>
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Immersive audio</th>
+                  <td>
+                    <span class="plan-status">
+                      <img src="../assets/images/logo-croix.svg" alt="" width="20" height="20" />
+                      <span class="sr-only">Not included</span>
+                    </span>
+                  </td>
+                  <td>
+                    <span class="plan-status">
+                      <img src="../assets/images/logo-croix.svg" alt="" width="20" height="20" />
+                      <span class="sr-only">Not included</span>
+                    </span>
+                  </td>
+                  <td>
+                    <span class="plan-status">
+                      <img
+                        src="../assets/images/logo-valide-blanc.svg"
+                        alt=""
+                        width="20"
+                        height="20"
+                      />
+                      <span class="sr-only">Included</span>
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="plan-note" data-reveal>
+            Pricing above is shown for educational mockup purposes.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--contrast">
+        <div class="container feature feature--stacked">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Watch your way</p>
+            <h2>Move from one device to the next without losing the experience</h2>
+            <p>
+              Start a movie on TV, continue on tablet and keep your content close with
+              a responsive interface designed around continuity.
+            </p>
+          </div>
+
+          <figure class="feature__media feature__media--device" data-reveal>
+            <img
+              src="../assets/images/original.jpeg"
+              alt="Disney+ available on television, laptop, tablet and smartphone"
+              width="1600"
+              height="900"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container feature-grid">
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon">
+              <img
+                src="../assets/images/logo-signe-mathematique.svg"
+                alt=""
+                width="44"
+                height="44"
+              />
+            </div>
+            <h3>Endless entertainment</h3>
+            <p>
+              Movies, series, documentaries and Originals for every audience, all
+              available on demand from one subscription.
+            </p>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon">
+              <img src="../assets/images/logo-ecran-couleur.png" alt="" width="44" height="44" />
+            </div>
+            <h3>Available on your favourite devices</h3>
+            <p>
+              Stream on connected TVs, desktop browsers, mobile phones, tablets and
+              consoles through one clear and consistent interface.
+            </p>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <div class="info-card__icon">
+              <img src="../assets/images/original_9.png" alt="" width="44" height="44" />
+            </div>
+            <h3>Intuitive parental controls</h3>
+            <p>
+              Dedicated profiles, maturity ratings and simple settings make family use
+              safer and easier to manage.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="section section--faq">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Frequently asked questions</p>
+            <h2>The essential answers before you subscribe</h2>
+          </div>
+
+          <div class="faq__toolbar" data-reveal>
+            <button class="button button--ghost button--small" type="button" data-accordion-toggle>
+              Open all
+            </button>
+          </div>
+
+          <div class="faq" data-reveal>
+            <article class="faq-item is-open">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="faq-en-1"
+                  id="faq-en-button-1"
+                >
+                  What is Disney+?
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-en-1" role="region" aria-labelledby="faq-en-button-1">
+                <p>
+                  Disney+ is a subscription streaming service bringing together Disney,
+                  Pixar, Marvel, Star Wars, National Geographic and Star in one place.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-en-2"
+                  id="faq-en-button-2"
+                >
+                  What can I watch on Disney+?
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-en-2" role="region" aria-labelledby="faq-en-button-2">
+                <p>
+                  You can watch blockbuster movies, beloved series, family content,
+                  documentaries, acclaimed Originals and premium exclusive titles.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-en-3"
+                  id="faq-en-button-3"
+                >
+                  Which devices support Disney+?
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-en-3" role="region" aria-labelledby="faq-en-button-3">
+                <p>
+                  The service is available on smart TVs, desktop browsers, smartphones,
+                  tablets and most recent games consoles.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-en-4"
+                  id="faq-en-button-4"
+                >
+                  What does my Disney+ plan include?
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-en-4" role="region" aria-labelledby="faq-en-button-4">
+                <p>
+                  Depending on the offer, you get a different level of video quality,
+                  simultaneous streams, download options and either an ad-supported or
+                  ad-free viewing experience.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <h3>
+                <button
+                  class="faq-question"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-en-5"
+                  id="faq-en-button-5"
+                >
+                  Is Disney+ suitable for families?
+                </button>
+              </h3>
+              <div class="faq-answer" id="faq-en-5" role="region" aria-labelledby="faq-en-button-5">
+                <p>
+                  Yes. Profiles, parental settings and maturity controls make it easy
+                  to tailor the experience to both adults and younger viewers.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--devices">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Available on your preferred devices</p>
+            <h2>Consistent access across every major screen</h2>
+          </div>
+
+          <div class="device-grid">
+            <article class="device-card" data-reveal>
+              <img src="../assets/images/logo-television.png" alt="" width="84" height="54" />
+              <h3>TVs</h3>
+              <p>Amazon Fire TV, Android TV, Apple TV, Chromecast, LG and Samsung</p>
+            </article>
+
+            <article class="device-card" data-reveal>
+              <img
+                src="../assets/images/logo-ecran-ordinateur.png"
+                alt=""
+                width="84"
+                height="54"
+              />
+              <h3>Computers</h3>
+              <p>Chrome, Edge, Firefox and Safari on macOS and Windows</p>
+            </article>
+
+            <article class="device-card" data-reveal>
+              <img src="../assets/images/logo-tablet.png" alt="" width="54" height="54" />
+              <h3>Phones and tablets</h3>
+              <p>iPhone, iPad, Android phones and Android tablets</p>
+            </article>
+
+            <article class="device-card" data-reveal>
+              <img src="../assets/images/logo-manette.png" alt="" width="84" height="54" />
+              <h3>Games consoles</h3>
+              <p>PlayStation and Xbox systems compatible with the Disney+ app</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <img src="../assets/images/logo-disney.svg" alt="" width="78" height="32" />
+        <nav aria-label="Footer links">
+          <ul class="footer-links">
+            <li><a href="../index.html" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="./index.html">English</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <p class="footer-note">
+          Unofficial educational project. Demo built with HTML, CSS and JavaScript.
+          <span id="current-year">2026</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="../js/site.js"></script>
+  </body>
+</html>
